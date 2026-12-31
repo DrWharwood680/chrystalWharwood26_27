@@ -1,1 +1,11 @@
 
+body {
+    background-color: #FAF7F0;
+    color: #22304B;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #566B3E;
+}
+
