@@ -10,11 +10,18 @@ body {
 
 h1 {
     color: #566B3E;
+    margin-top: 0;
+    margin-bottom: 20px;
+
 }
 
 
 img {
     max-width: 100%;
-    height: auto;
-    display: block;
+    height: 
+    auto;
+    display: 
+    block;
+    margin-bottom: 20px;
+
 }
